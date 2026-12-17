@@ -1,0 +1,11 @@
+{
+  "drive_curves": 13,
+  "sense_curves": 15,
+  "crossings": 119,
+  "pads": 71,
+  "coverage_median_mm": 9.8,
+  "coverage_p90_mm": 47.9,
+  "coverage_max_mm": 105.9,
+  "within_20mm_frac": 0.744,
+  "ilp_t_max_mm": NaN
+}
