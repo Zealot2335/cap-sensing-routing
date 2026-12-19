@@ -173,3 +173,11 @@ python core/prepare_mesh.py my_part.stl -o data/my_part.npz --pitch 3 --smooth 6
 
 几何方法参考：Keenan Crane, Mathieu Desbrun, Peter Schröder.
 *Trivial Connections on Discrete Surfaces.* SGP 2010.
+
+---
+
+## 10. 许可
+
+本仓库代码以 [MIT License](LICENSE) 发布。
+`data/fr3_link5.npz` 派生自 Franka Robotics 的 `franka_description`（版权归 Franka Robotics GmbH），
+不在 MIT 许可范围内，仅供演示使用。
